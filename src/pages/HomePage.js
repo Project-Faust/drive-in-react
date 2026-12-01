@@ -22,8 +22,10 @@ export default function HomePage() {
         <img src={logo} alt="Belmont Drive-In logo" />
       </div>
 
-      <div class="alert alert-danger text-center col-lg-9 mx-auto" role="alert">
-        We will be <strong>closed</strong> for the weekend of <strong>11/27/2026</strong> & <strong>11/28/2026</strong> in observance of Thanksgiving!
+      <div class="alert alert-success text-center col-lg-9 mx-auto" role="alert">
+        Our last weekend of the year is this the weekend of 12/4/2026 and 12/5/2026!
+        <br />
+        Please come join us and bring all of your ugly Christmas sweaters, Christmas PJs, and National Lampoon's apparel!
       </div>
 
       <div className="d-flex justify-content-center align-items-center mw-100">
