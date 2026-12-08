@@ -23,9 +23,13 @@ export default function HomePage() {
       </div>
 
       <div class="alert alert-success text-center col-lg-9 mx-auto" role="alert">
-        Our last weekend of the year is this the weekend of 12/4/2026 and 12/5/2026!
+        We hope everyone had a wonderful 2026 season with us!
         <br />
-        Please come join us and bring all of your ugly Christmas sweaters, Christmas PJs, and National Lampoon's apparel!
+        We are closed for the Holidays and winter months!
+        <br />
+        We look forward to seeing everyone in 2027!
+        <br />
+        Keep in touch with us on Facebook for updates!
       </div>
 
       <div className="d-flex justify-content-center align-items-center mw-100">
@@ -138,25 +142,6 @@ export default function HomePage() {
                     className=" col border border-3 rounded border-secondary-subtle shadow-2b p-3 m-3 mw-100"
                     style={{ backgroundColor: "#004280" }}
                   >
-                    <div>
-                      <h4 className="h1 remember-header text-decoration-underline shadow-2b">
-                        <strong></strong>
-                      </h4>
-
-                      <section>
-                        <h5 className="h1 remember-header text-decoration-underline shadow-2b">
-                          <strong>Friday 12/4/2026</strong> <br />&<br /> <strong>Saturday 12/5/2026</strong>
-                        </h5>
-
-                        <p className="h3 text-light text-start text-center p-3">
-                          <strong>Elf</strong>
-                          <br />
-                          will be followed by
-                          <br />
-                          <strong>National Lampoon's Christmas Vacation</strong>
-                        </p>
-                      </section>
-                    </div>
 
                     <div className="d-flex justify-content-center">
                       <img
